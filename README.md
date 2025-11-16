@@ -21,7 +21,7 @@
 
 ```bash
 # 1. Клонируйте репозиторий
-git clone <your-repo-url>
+git clone https://github.com/sparrow1110/menu-test.git
 cd menu_project
 
 # 2. Создайте виртуальное окружение
