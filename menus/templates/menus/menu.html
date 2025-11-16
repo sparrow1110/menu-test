@@ -1,0 +1,16 @@
+{% load menu_tags %}
+<ul>
+{% for item in roots %}
+    <li>
+        <a href="{{ item|item_url }}"
+           {% if item.id == active_id %}class="active"{% endif %}>
+            {{ item.title }}
+        </a>
+        {% with children=children_map|get_item:item.id %}
+            {% if item.id in path_active and children %}
+                {% include "menus/menu.html" with roots=children expanded=expanded active_id=active_id children_map=children_map %}
+            {% endif %}
+        {% endwith %}
+    </li>
+{% endfor %}
+</ul>

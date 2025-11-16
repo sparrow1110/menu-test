@@ -1,0 +1,25 @@
+{% load static %}
+{% load menu_tags %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Древовидное меню</title>
+    <link rel="stylesheet" href="{% static 'css/menu.css' %}">
+</head>
+<body>
+
+    <div class="menu-bar">
+        <div class="menu-group">
+            <h3>Основное</h3>
+            {% draw_menu 'main_menu' %}
+        </div>
+
+        <div class="menu-group">
+            <h3>Дополнительное</h3>
+            {% draw_menu 'menu2' %}
+        </div>
+    </div>
+
+</body>
+</html>
